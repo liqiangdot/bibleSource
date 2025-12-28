@@ -1,0 +1,70 @@
+书卷编号对照表
+==================================================
+ID    中文简写     英文简写       中文全称        
+--------------------------------------------------
+1     创        Gen       
+2     出        Ex        
+3     利        Lev       
+4     民        Num       
+5     申        Deut      
+6     书        Josh      
+7     士        Judg      
+8     得        Ruth      
+9     撒上       1 Sam     
+10    撒下       2 Sam     
+11    王上       1 Kgs     
+12    王下       2 Kgs     
+13    代上       1 Chr     
+14    代下       2 Chr     
+15    拉        Ezra      
+16    尼        Neh       
+17    斯        Esth      
+18    伯        Job       
+19    诗        Ps        
+20    箴        Prov      
+21    传        Ecc       
+22    歌        Song      
+23    赛        Is        
+24    耶        Jer       
+25    哀        Lam       
+26    结        Ezek      
+27    但        Dan       
+28    何        Hos       
+29    珥        Joel      
+30    摩        Amos      
+31    俄        Obad      
+32    拿        Jon       
+33    弥        Mic       
+34    鸿        Nah       
+35    哈        Hab       
+36    番        Zeph      
+37    该        Hag       
+38    亚        Zech      
+39    玛        Mal       
+40    太        Mt        
+41    可        Mk        
+42    路        Lk        
+43    约        Jn        
+44    徒        Acts      
+45    罗        Rom       
+46    林前       1 Cor     
+47    林后       2 Cor     
+48    加        Gal       
+49    弗        Eph       
+50    腓        Phil      
+51    西        Col       
+52    帖前       1 Thes    
+53    帖后       2 Thes    
+54    提前       1 Tim     
+55    提后       2 Tim     
+56    多        Tit       
+57    门        Phlm      
+58    来        Heb       
+59    雅        Jas       
+60    彼前       1 Pet     
+61    彼后       2 Pet     
+62    约壹       1 Jn      
+63    约贰       2 Jn      
+64    约叁       3 Jn      
+65    犹        Jude      
+66    启        Rev       
